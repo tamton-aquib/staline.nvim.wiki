@@ -11,10 +11,10 @@ require("staline").setup {
 	sections = {
 		left = {
 			'▊', ' ', { 'Evil', ' ' }, ' ',         -- The mode and evil sign
-			'file_size', ' ',                      -- Filesize
+			'file_size', ' ',                        -- Filesize
 			{ 'StalineFile', 'filename' }, ' '       -- Filename in different highlight
 		},
-		mid = { ' ', 'lsp_name' },                  -- "lsp_name" is still a little buggy
+		mid = { ' ', 'lsp_name' },                      -- "lsp_name" is still a little buggy
 		right = {
 			{ 'StalineEnc', vim.bo.fileencoding:upper() }, '  ',  -- Example for custom section
 			{ 'StalineEnc', 'cool_symbol' }, ' ',                 -- the cool_symbol for your OS
