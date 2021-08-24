@@ -30,3 +30,4 @@ vim.cmd [[hi Evil        guifg=#f36365 guibg=#202328]]       -- Higlight for Evi
 vim.cmd [[hi StalineEnc  guifg=#7d9955 guibg=#202328]]       -- Encoding Highlight
 vim.cmd [[hi StalineGit  guifg=#8583b3 guibg=#202328]]       -- Branch Name Highlight
 vim.cmd [[hi StalineFile guifg=#c37cda guibg=#202328]]       -- File name Highlight
+```
