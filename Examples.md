@@ -106,9 +106,12 @@ require "staline".setup {
 ```
 
 ## Color line:
-![color_line_normal](https://i.imgur.com/dRZK6bA.png)
-![color_line_insert](https://i.imgur.com/NC4yszE.png)
 * NOTE: this is for the crazies out there....
+* normal mode:
+![color_line_normal](https://i.imgur.com/dRZK6bA.png)
+* insert mode:
+![color_line_insert](https://i.imgur.com/NC4yszE.png)
+
 
 Config:
 ```lua
