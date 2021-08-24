@@ -1,5 +1,5 @@
 ## Evil line:
-![evil line](https://i.imgur.com/q64sLaw.png)
+![evil_line](https://i.imgur.com/q64sLaw.png)
 
 Config:
 ```lua
@@ -34,7 +34,7 @@ vim.cmd [[hi StalineFile guifg=#c37cda guibg=#202328]]       -- File name Highli
 ---
 
 ## Pebble line:
-![pebble line](https://i.imgur.com/iieuF1h.png)
+![pebble_line](https://i.imgur.com/iieuF1h.png)
 
 Config:
 ```lua
@@ -79,7 +79,7 @@ require'staline'.setup {
 ---
 
 ## Simple line:
-![simple line](https://i.imgur.com/o3OAdLi.png)
+![simple_line](https://i.imgur.com/o3OAdLi.png)
 
 Config:
 ```lua
@@ -105,3 +105,18 @@ require "staline".setup {
 
 ```
 
+## Color line:
+![color_line_normal](https://i.imgur.com/dRZK6bA.png)
+![color_line_insert](https://i.imgur.com/NC4yszE.png)
+* NOTE: this is for the crazies out there....
+
+Config:
+```lua
+require "staline".setup {
+	sections = { left =
+		{ ("▁"):rep(vim.o.columns) },
+		mid = {},
+		right = {}
+	},
+}
+```
