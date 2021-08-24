@@ -1,4 +1,4 @@
-## Evil line example:
+## Evil line:
 ![evil line](https://i.imgur.com/q64sLaw.png)
 
 Config:
@@ -30,4 +30,47 @@ vim.cmd [[hi Evil        guifg=#f36365 guibg=#202328]]       -- Higlight for Evi
 vim.cmd [[hi StalineEnc  guifg=#7d9955 guibg=#202328]]       -- Encoding Highlight
 vim.cmd [[hi StalineGit  guifg=#8583b3 guibg=#202328]]       -- Branch Name Highlight
 vim.cmd [[hi StalineFile guifg=#c37cda guibg=#202328]]       -- File name Highlight
+```
+---
+
+## Pebble line:
+![pebble line](https://i.imgur.com/iieuF1h.png)
+
+Config:
+```lua
+require'staline'.setup {
+
+	sections = {
+		left = {
+			' ', 'right_sep_double', '-mode', 'left_sep_double', ' ',
+			'right_sep', '-file_name', 'left_sep', ' ',
+			'right_sep_double', '-branch', 'left_sep_double', ' ',
+		},
+		mid  = {'lsp'},
+		right= {
+			'right_sep', '-cool_symbol', 'left_sep', ' ',
+			'right_sep', '- ', '-lsp_name', '- ', 'left_sep',
+			'right_sep_double', '-line_column', 'left_sep_double', ' ',
+		}
+	},
+
+	defaults={
+		fg = "#986fec",
+		cool_symbol = "  ",
+		left_separator = "",
+		right_separator = "",
+		-- line_column = "%l:%c [%L]",
+		true_colors = true,
+		line_column = "[%l:%c] 並%p%% "
+		-- font_active = "bold"
+	},
+	mode_colors = {
+		n  = "#181a23",
+		i  = "#181a23",
+		ic = "#181a23",
+		c  = "#181a23",
+		v  = "#181a23"       -- etc
+	}
+}
+
 ```
