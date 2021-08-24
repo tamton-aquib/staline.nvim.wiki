@@ -116,10 +116,11 @@ require "staline".setup {
 Config:
 ```lua
 require "staline".setup {
-	sections = { left =
-		{ ("▁"):rep(vim.o.columns) },
+	sections = { 
+		left = { ("▁"):rep(vim.o.columns) },
 		mid = {},
 		right = {}
 	},
 }
 ```
+
